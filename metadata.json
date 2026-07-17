@@ -1,0 +1,6 @@
+{
+  "name": "OboTeaching UniApp Client",
+  "description": "Enterprise-grade UniApp user-facing client for OboTeaching (One-on-One Tutoring System), featuring nearby searches, trial bookings, wallet, teacher scheduling, and mock/real API switches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

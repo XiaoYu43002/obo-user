@@ -1,0 +1,111 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "OboTeaching",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/nearby/nearby",
+      "style": {
+        "navigationBarTitleText": "找老师"
+      }
+    },
+    {
+      "path": "pages/teacher-detail/teacher-detail",
+      "style": {
+        "navigationBarTitleText": "老师详情"
+      }
+    },
+    {
+      "path": "pages/bookings/bookings",
+      "style": {
+        "navigationBarTitleText": "我的约课"
+      }
+    },
+    {
+      "path": "pages/booking-detail/booking-detail",
+      "style": {
+        "navigationBarTitleText": "预约详情"
+      }
+    },
+    {
+      "path": "pages/wallet/wallet",
+      "style": {
+        "navigationBarTitleText": "我的钱包"
+      }
+    },
+    {
+      "path": "pages/notifications/notifications",
+      "style": {
+        "navigationBarTitleText": "消息通知"
+      }
+    },
+    {
+      "path": "pages/profile/profile",
+      "style": {
+        "navigationBarTitleText": "个人中心"
+      }
+    },
+    {
+      "path": "pages/chat/chat",
+      "style": {
+        "navigationBarTitleText": "在线沟通",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/addresses/addresses",
+      "style": {
+        "navigationBarTitleText": "地址管理"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "OboTeaching",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f7f9fc"
+  },
+  "tabBar": {
+    "color": "#94a3b8",
+    "selectedColor": "#0284c7",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/nearby/nearby",
+        "text": "找老师",
+        "iconPath": "static/tab/search.png",
+        "selectedIconPath": "static/tab/search-active.png"
+      },
+      {
+        "pagePath": "pages/bookings/bookings",
+        "text": "约课",
+        "iconPath": "static/tab/booking.png",
+        "selectedIconPath": "static/tab/booking-active.png"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的",
+        "iconPath": "static/tab/user.png",
+        "selectedIconPath": "static/tab/user-active.png"
+      }
+    ]
+  }
+}
